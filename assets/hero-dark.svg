@@ -27,25 +27,34 @@
       <stop offset="100%" stop-color="#E5B8C6" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="archGrad" x1="145" y1="38" x2="145" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#25283D" />
-      <stop offset="100%" stop-color="#1B1E2E" />
+    <linearGradient id="windowSky" x1="145" y1="32" x2="145" y2="166" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21253B" />
+      <stop offset="65%" stop-color="#292D47" />
+      <stop offset="100%" stop-color="#333654" />
     </linearGradient>
 
-    <linearGradient id="screenGrad" x1="95" y1="112" x2="195" y2="182" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#24293D" />
-      <stop offset="100%" stop-color="#1A1E2E" />
+    <linearGradient id="screenGrad" x1="99" y1="120" x2="191" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#252A3F" />
+      <stop offset="100%" stop-color="#191D2D" />
     </linearGradient>
 
-    <linearGradient id="deskLine" x1="42" y1="196" x2="248" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#4A4E69" stop-opacity="0" />
-      <stop offset="20%" stop-color="#6C7394" stop-opacity="0.7" />
-      <stop offset="80%" stop-color="#6C7394" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#4A4E69" stop-opacity="0" />
+    <linearGradient id="tableTop" x1="44" y1="192" x2="246" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3A3F5B" />
+      <stop offset="50%" stop-color="#474D6E" />
+      <stop offset="100%" stop-color="#3A3F5B" />
+    </linearGradient>
+
+    <linearGradient id="legFade" x1="0" y1="199" x2="0" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E4463" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#3E4463" stop-opacity="0" />
     </linearGradient>
 
     <clipPath id="cardClip">
       <rect x="0.5" y="0.5" width="859" height="249" rx="18" />
+    </clipPath>
+
+    <clipPath id="windowClip">
+      <path d="M74 166 V98 A71 71 0 0 1 216 98 V166 Z" />
     </clipPath>
 
     <!-- Typing Reveal Clip Paths -->
@@ -73,8 +82,8 @@
 
   <!-- Ambient Floating Orbs -->
   <g clip-path="url(#cardClip)">
-    <circle cx="150" cy="115" r="145" fill="url(#orbLavender)">
-      <animate attributeName="cx" values="150;170;150" dur="14s" repeatCount="indefinite" />
+    <circle cx="145" cy="115" r="145" fill="url(#orbLavender)">
+      <animate attributeName="cx" values="145;165;145" dur="14s" repeatCount="indefinite" />
       <animate attributeName="cy" values="115;100;115" dur="14s" repeatCount="indefinite" />
     </circle>
     <circle cx="720" cy="75" r="160" fill="url(#orbSage)">
@@ -86,66 +95,87 @@
     </circle>
   </g>
 
-  <!-- Left Lo-Fi Cozy Coder Desk Vignette -->
+  <!-- Left Window-Side Cozy Desk Scene (No Character) -->
   <g>
-    <!-- Soft Arch Window Backdrop -->
-    <path d="M76 196 V112 A69 69 0 0 1 214 112 V196 Z" fill="url(#archGrad)" stroke="#333852" stroke-width="1.2" />
+    <!-- Arch Window Frame & Sky View -->
+    <path d="M74 166 V98 A71 71 0 0 1 216 98 V166 Z" fill="url(#windowSky)" stroke="#404666" stroke-width="1.5" />
 
-    <!-- Subtle Window Stars & Crescent Moon -->
-    <circle cx="176" cy="78" r="9" fill="#E5B8C6" opacity="0.75" />
-    <circle cx="180" cy="75" r="8" fill="#23263A" />
-    <circle cx="106" cy="78" r="1.5" fill="#C4B5FD" opacity="0.85">
-      <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="132" cy="64" r="1.2" fill="#8FBCBB" opacity="0.7">
-      <animate attributeName="opacity" values="0.85;0.25;0.85" dur="5.2s" repeatCount="indefinite" />
-    </circle>
-    <path d="M117 94 L118.5 97.5 L122 99 L118.5 100.5 L117 104 L115.5 100.5 L112 99 L115.5 97.5 Z" fill="#C4B5FD" opacity="0.7">
-      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="3.8s" repeatCount="indefinite" />
-    </path>
+    <g clip-path="url(#windowClip)">
+      <!-- Soft Night Horizon Hills -->
+      <path d="M70 150 Q112 134 150 148 T222 144 V170 H70 Z" fill="#1E2235" opacity="0.7" />
+      <path d="M70 158 Q120 146 168 156 T222 152 V170 H70 Z" fill="#181B2C" opacity="0.85" />
 
-    <!-- Minimalist Succulent Plant (Left) -->
-    <path d="M68 180 L84 180 L81.5 196 L70.5 196 Z" fill="#D8A7B1" opacity="0.88" />
-    <rect x="66.5" y="177" width="19" height="3.5" rx="1.5" fill="#E5B8C6" />
-    <path d="M76 177 C71 170, 66 167, 68 163 C72 164, 75 170, 76 177 Z" fill="#8FBCBB" />
-    <path d="M76 177 C81 170, 86 167, 84 163 C80 164, 77 170, 76 177 Z" fill="#A3BE8C" />
-    <path d="M76 177 C74 168, 74 161, 76 158 C78 161, 78 168, 76 177 Z" fill="#A7C4B5" />
+      <!-- Crescent Moon -->
+      <circle cx="180" cy="68" r="16" fill="#E5B8C6" opacity="0.12" />
+      <circle cx="180" cy="68" r="9.5" fill="#E5B8C6" opacity="0.88" />
+      <circle cx="184" cy="65" r="8.5" fill="#23273E" />
 
-    <!-- Sleek Laptop -->
-    <rect x="97" y="120" width="96" height="66" rx="7" fill="url(#screenGrad)" stroke="#484F70" stroke-width="1.5" />
-    <!-- Code Lines on Screen -->
-    <rect x="107" y="131" width="24" height="3.5" rx="1.75" fill="#C4B5FD" opacity="0.9" />
-    <rect x="135" y="131" width="14" height="3.5" rx="1.75" fill="#8FBCBB" opacity="0.7" />
-    <rect x="113" y="140" width="38" height="3.5" rx="1.75" fill="#8FBCBB" opacity="0.85" />
-    <rect x="155" y="140" width="20" height="3.5" rx="1.75" fill="#E5B8C6" opacity="0.8" />
-    <rect x="113" y="149" width="28" height="3.5" rx="1.75" fill="#E5B8C6" opacity="0.75" />
-    <rect x="145" y="149" width="26" height="3.5" rx="1.75" fill="#C4B5FD" opacity="0.65" />
-    <rect x="107" y="158" width="18" height="3.5" rx="1.75" fill="#A3BE8C" opacity="0.85" />
-    <rect x="129" y="158" width="32" height="3.5" rx="1.75" fill="#9AA5BE" opacity="0.55" />
-    <rect x="107" y="167" width="8" height="3.5" rx="1.75" fill="#C4B5FD" opacity="0.9">
+      <!-- Twinkling Stars & Sparkle -->
+      <circle cx="105" cy="70" r="1.5" fill="#C4B5FD">
+        <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="136" cy="52" r="1.2" fill="#8FBCBB">
+        <animate attributeName="opacity" values="0.85;0.25;0.85" dur="5.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="155" cy="84" r="1.1" fill="#E5B8C6">
+        <animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.6s" repeatCount="indefinite" />
+      </circle>
+      <path d="M119 92 L120.5 95.5 L124 97 L120.5 98.5 L119 102 L117.5 98.5 L114 97 L117.5 95.5 Z" fill="#C4B5FD" opacity="0.85">
+        <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.8s" repeatCount="indefinite" />
+      </path>
+
+      <!-- Subtle Window Pane Mullions -->
+      <line x1="145" y1="27" x2="145" y2="166" stroke="#404666" stroke-width="1" opacity="0.55" />
+      <line x1="74" y1="106" x2="216" y2="106" stroke="#404666" stroke-width="1" opacity="0.55" />
+    </g>
+
+    <!-- Window Sill -->
+    <rect x="66" y="165" width="158" height="4.5" rx="2.25" fill="#3B415E" stroke="#4D5478" stroke-width="0.8" />
+
+    <!-- Desk / Table Structure -->
+    <rect x="60" y="199" width="5.5" height="22" rx="2" fill="url(#legFade)" />
+    <rect x="224.5" y="199" width="5.5" height="22" rx="2" fill="url(#legFade)" />
+    <rect x="44" y="192" width="202" height="7" rx="3.5" fill="url(#tableTop)" stroke="#586085" stroke-width="0.9" />
+
+    <!-- Mini Potted Succulent (Left Side of Table) -->
+    <path d="M58 177 L74 177 L71.5 192 H60.5 Z" fill="#D8A7B1" opacity="0.92" />
+    <rect x="56.5" y="174" width="19" height="3.5" rx="1.5" fill="#E5B8C6" />
+    <path d="M66 174 C61 167, 56 164, 58 160 C62 161, 65 167, 66 174 Z" fill="#8FBCBB" />
+    <path d="M66 174 C71 167, 76 164, 74 160 C70 161, 67 167, 66 174 Z" fill="#A3BE8C" />
+    <path d="M66 174 C64 165, 64 158, 66 155 C68 158, 68 165, 66 174 Z" fill="#A7C4B5" />
+
+    <!-- Sleek Open Laptop (Center of Table) -->
+    <rect x="99" y="120" width="92" height="63" rx="6.5" fill="url(#screenGrad)" stroke="#545C82" stroke-width="1.5" />
+    <!-- Code Lines on Laptop Screen -->
+    <rect x="109" y="131" width="22" height="3.5" rx="1.75" fill="#C4B5FD" opacity="0.92" />
+    <rect x="135" y="131" width="14" height="3.5" rx="1.75" fill="#8FBCBB" opacity="0.75" />
+    <rect x="115" y="140" width="36" height="3.5" rx="1.75" fill="#8FBCBB" opacity="0.88" />
+    <rect x="155" y="140" width="19" height="3.5" rx="1.75" fill="#E5B8C6" opacity="0.82" />
+    <rect x="115" y="149" width="26" height="3.5" rx="1.75" fill="#E5B8C6" opacity="0.78" />
+    <rect x="145" y="149" width="25" height="3.5" rx="1.75" fill="#C4B5FD" opacity="0.68" />
+    <rect x="109" y="158" width="17" height="3.5" rx="1.75" fill="#A3BE8C" opacity="0.88" />
+    <rect x="130" y="158" width="30" height="3.5" rx="1.75" fill="#9AA5BE" opacity="0.58" />
+    <rect x="109" y="167" width="7.5" height="3.5" rx="1.75" fill="#C4B5FD" opacity="0.95">
       <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite" />
     </rect>
-    <!-- Laptop Base -->
-    <path d="M88 188 H202 L207 195.5 H83 Z" fill="#323750" stroke="#484F70" stroke-width="1.2" />
-    <rect x="134" y="189.5" width="22" height="2" rx="1" fill="#636B8E" />
+    <!-- Laptop Keyboard Base -->
+    <path d="M90 184.5 H200 L205 192 H85 Z" fill="#353B56" stroke="#545C82" stroke-width="1.2" />
+    <rect x="134" y="186.5" width="22" height="2" rx="1" fill="#6B7399" />
 
-    <!-- Cozy Mug + Rising Steam (Right) -->
-    <rect x="210" y="176" width="18" height="19" rx="4" fill="#B4A7D6" opacity="0.9" />
-    <path d="M228 180 C233 180, 233 190, 228 190" stroke="#B4A7D6" stroke-width="2" stroke-linecap="round" fill="none" />
-    <path d="M215 171 C213 166, 217 162, 215 157" stroke="#D8DEE9" stroke-width="1.4" stroke-linecap="round" opacity="0.55">
+    <!-- Coffee Cup + Saucer + Rising Steam (Right Side of Table) -->
+    <rect x="208" y="172" width="19" height="19.5" rx="4.5" fill="#B4A7D6" opacity="0.94" />
+    <path d="M227 176.5 C232.5 176.5, 232.5 186.5, 227 186.5" stroke="#B4A7D6" stroke-width="2" stroke-linecap="round" fill="none" />
+    <path d="M213.5 167 C211.5 162, 215.5 158, 213.5 153" stroke="#D8DEE9" stroke-width="1.4" stroke-linecap="round" opacity="0.55">
       <animate attributeName="opacity" values="0.2;0.65;0.2" dur="3.4s" repeatCount="indefinite" />
       <animateTransform attributeName="transform" type="translate" values="0 2; 0 -3; 0 2" dur="3.4s" repeatCount="indefinite" />
     </path>
-    <path d="M222 172 C224 167, 220 163, 222 158" stroke="#D8DEE9" stroke-width="1.4" stroke-linecap="round" opacity="0.45">
+    <path d="M220.5 168 C222.5 163, 218.5 159, 220.5 154" stroke="#D8DEE9" stroke-width="1.4" stroke-linecap="round" opacity="0.45">
       <animate attributeName="opacity" values="0.55;0.15;0.55" dur="4s" repeatCount="indefinite" />
       <animateTransform attributeName="transform" type="translate" values="0 1; 0 -4; 0 1" dur="4s" repeatCount="indefinite" />
     </path>
 
-    <!-- Desk Surface Line -->
-    <line x1="42" y1="196" x2="248" y2="196" stroke="url(#deskLine)" stroke-width="1.5" stroke-linecap="round" />
-
-    <!-- Quirky Floating Code Tag -->
-    <g transform="translate(52, 52)">
+    <!-- Floating Code Tag -->
+    <g transform="translate(46, 40)">
       <rect x="0" y="0" width="44" height="20" rx="10" fill="#212538" stroke="#3E4463" stroke-width="1" />
       <text x="22" y="13.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#C4B5FD">&lt;/&gt;</text>
     </g>
@@ -194,7 +224,7 @@
       <tspan fill="#E5B8C6"> philosophy:</tspan>
       <tspan fill="#E2E8F0"> rm -rf /bad-code</tspan>
     </text>
-    <!-- Line 2 Typing + Blinking Cursor (Conflict-free wrapper) -->
+    <!-- Line 2 Typing + Blinking Cursor -->
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="2.65s" dur="0.05s" fill="freeze" />
       <rect x="302" y="177.5" width="7" height="13" rx="1.5" fill="#C4B5FD">
