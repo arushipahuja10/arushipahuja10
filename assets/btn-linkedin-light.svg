@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="38" viewBox="0 0 320 38" fill="none">
+  <defs>
+    <clipPath id="btnClipLL">
+      <rect x="0.5" y="0.5" width="319" height="37" rx="9" />
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="319" height="37" rx="9" fill="#FAF9FC" stroke="#CFC7E3" />
+  <g clip-path="url(#btnClipLL)">
+    <rect x="0" y="0" width="44" height="38" fill="#6D5E8D" />
+    <!-- Crisp LinkedIn 'in' Vector Icon -->
+    <path d="M16.2 15.6H13.1V25.2H16.2V15.6ZM14.65 10.8C13.62 10.8 12.8 11.62 12.8 12.65C12.8 13.68 13.62 14.5 14.65 14.5C15.68 14.5 16.5 13.68 16.5 12.65C16.5 11.62 15.68 10.8 14.65 10.8ZM28.2 19.65C28.2 16.68 26.6 15.25 24.3 15.25C22.45 15.25 21.62 16.28 21.15 17V15.6H18.15C18.2 16.48 18.15 25.2 18.15 25.2H21.25V19.85C21.25 19.55 21.28 19.26 21.37 19.05C21.6 18.48 22.15 17.88 23.08 17.88C24.28 17.88 24.95 18.8 24.95 20.15V25.2H28.2V19.65Z" fill="#FFFFFF" />
+  </g>
+  <text x="58" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#262837">
+    Contact Me <tspan fill="#7C6BA6" font-weight="400">·</tspan> <tspan fill="#4A5168" font-weight="500">LinkedIn (@arushipahuja10)</tspan>
+  </text>
+</svg>

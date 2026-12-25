@@ -11,11 +11,19 @@
 
 <!-- Contact & Connect Bar -->
 <a href="https://linkedin.com/in/arushipahuja10" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Contact%20Me-LinkedIn%20(%40arushipahuja10)-6D5E8D?style=flat-square&logo=linkedin&logoColor=ECEFF4&labelColor=2E3345" alt="Contact Me — LinkedIn (@arushipahuja10)" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
+    <img height="38" src="./assets/btn-linkedin-dark.svg" alt="Contact Me — LinkedIn (@arushipahuja10)" />
+  </picture>
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://github.com/arushipahuja10" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/GitHub-%40arushipahuja10-4A5568?style=flat-square&logo=github&logoColor=ECEFF4&labelColor=2E3345" alt="GitHub — @arushipahuja10" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg" />
+    <img height="38" src="./assets/btn-github-dark.svg" alt="GitHub — @arushipahuja10" />
+  </picture>
 </a>
 
 </div>
